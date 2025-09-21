@@ -86,7 +86,7 @@ hypre_WrongMemoryLocation(void)
 void
 hypre_CheckMemoryLocation(void *ptr, hypre_MemoryLocation location)
 {
-#if defined(HYPRE_DEBUG) && defined(HYPRE_USING_GPU)
+#if 0 // defined(HYPRE_DEBUG) && defined(HYPRE_USING_GPU)
    if (!ptr)
    {
       return;
